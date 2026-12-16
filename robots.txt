@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\nSitemap: https://www.tugrultuncel.com/sitemap.xml\n
