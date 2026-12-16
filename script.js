@@ -12,3 +12,5 @@ f&&f.addEventListener("submit",async e=>{
   }catch(err){s.className="form-status err";s.textContent="Sorry, the message could not be sent"+(err.message?": "+err.message:"")+". Please email me at tugrultuncel95@gmail.com.";}
   finally{btn.disabled=false;btn.textContent="Send";}
 });
+if("IntersectionObserver"in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".card,.stats div,.item").forEach(el=>{el.classList.add("reveal");io.observe(el)});}
