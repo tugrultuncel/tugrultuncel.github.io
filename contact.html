@@ -31,13 +31,15 @@
   <h1>Contact</h1>
   <p class="lead">Looking for a data engineer, or have a data problem to solve? Write to me and I will reply within one business day.</p>
   <p><a class="btn primary" href="mailto:tugrultuncel95@gmail.com">tugrultuncel95@gmail.com</a></p>
-  <form class="form" action="https://formspree.io/f/FORM_ID" method="POST">
+  <form class="form" id="contact-form" action="https://formspree.io/f/xjyrobga" method="POST">
     <div class="row"><label>First name<input name="first_name" required autocomplete="given-name"></label>
     <label>Last name<input name="last_name" autocomplete="family-name"></label></div>
     <label>Email<input type="email" name="email" required autocomplete="email"></label>
     <label>Message<textarea name="message" rows="6" required></textarea></label>
-    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp">
+    <input type="hidden" name="_subject" value="New message from tugrultuncel.com">
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
     <button class="btn primary" type="submit">Send</button>
+    <p class="form-status" role="status" aria-live="polite"></p>
   </form>
 </section>
 </main>
